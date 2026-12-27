@@ -60,6 +60,39 @@ html = html
 const safeJs = js.replaceAll('</script', '<\\/script')
 html = html.replace('</body>', '<script>' + table + '</script>\n<script type="module">' + safeJs + '</script>\n</body>')
 
+const notice = `<!--
+AI Game Manager / AI 游戏经理
+
+Source code: MIT License. Artwork (AI-assisted) and in-game text: All rights reserved.
+源代码为 MIT 许可；美术图片（AI 辅助生成）与游戏文案保留所有权利。
+
+This file bundles decimal.js:
+
+The MIT Licence.
+
+Copyright (c) 2025 Michael Mclaughlin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+`
+html = html.replace('<!doctype html>', '<!doctype html>\n' + notice)
+if (!html.includes('Michael Mclaughlin')) throw new Error('没有写入 decimal.js 版权声明')
 mkdirSync(out, { recursive: true })
 writeFileSync(join(out, 'AI游戏经理.html'), html)
 console.log('已生成 release/AI游戏经理.html', (html.length / 1048576).toFixed(2), 'MB，内嵌图片', Object.keys(pngs).length, '张')
