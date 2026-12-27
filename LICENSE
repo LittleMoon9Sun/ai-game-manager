@@ -24,8 +24,9 @@ SOFTWARE.
 
 Scope of this license / 许可范围
 
-This MIT license applies to the SOURCE CODE only (the files under src/,
-tests/, scripts/ and the build configuration).
+This MIT license applies to the SOURCE CODE only: the files under src/
+(except src/content/), tests/ and scripts/, plus the build configuration
+(package.json, tsconfig.json, index.html).
 
 It does NOT apply to:
   - the image files under public/assets/ (AI-assisted generated artwork), and
@@ -34,10 +35,11 @@ It does NOT apply to:
 Those are All Rights Reserved. You may play the game and read them, but you may
 not extract, redistribute, or use them in other works without permission.
 
-本许可证（MIT）只适用于源代码（src/、tests/、scripts/ 和构建配置）。
+本许可证（MIT）只适用于源代码：src/ 下的文件（src/content/ 除外）、tests/、
+scripts/，以及构建配置（package.json、tsconfig.json、index.html）。
 
 不适用于：
   - public/assets/ 下的全部图片（AI 辅助生成的美术素材）；
   - src/content/ 下的游戏文案、笑话和剧情内容。
 
-这两部分保留所有权利：可以游玩和阅读，但未经许可不得提取、再分发，或用于其他作品。
+这两部分保留所有权利：允许游玩和阅读，未经许可不得提取、再分发，或用于其他作品。

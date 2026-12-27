@@ -16,6 +16,8 @@
 
 *A tiny pixel idle game about shipping AI-generated junk. One click = one game. Pure front-end, offline, no purchases, no data collection.*
 
+> 小周已下班，水瓶还在加班。
+
 ## 怎么玩
 
 **最省事：** 去 [Releases](../../releases) 下载 `AI-Game-Manager.zip`，解压，双击里面的 `AI游戏经理.html`，用浏览器打开。不用装东西，不用联网。
@@ -41,20 +43,27 @@ npm run release  # 生成单文件版 release/AI游戏经理.html（图片全内
 
 手机上直接打开本地 html 文件，各家浏览器表现不一（微信、iOS 文件预览常常不跑脚本）。想在手机上玩，用电脑端或者自己部署到网站上更稳。
 
-## 许可
+## 许可 / License
 
-- **源代码**：MIT，见 [LICENSE](LICENSE)。想看就看，想改就改。
-- **美术图片**（`public/assets/`，AI 辅助生成）和**游戏文案**（`src/content/`）：**保留所有权利**。可以玩，可以看，但别拆出去重新发布，也别拿去做别的作品。
-- 第三方依赖的许可声明在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本仓库的内容按下表分别授权。
 
-玩法灵感来自 Orteil 的《Cookie Clicker》以及放置类游戏这一类型，没有使用其任何代码、文字或美术。
+| 内容 | 位置 | 授权方式 |
+| --- | --- | --- |
+| 源代码 | `src/`（不含 `src/content/`）、`tests/`、`scripts/`、构建配置 | MIT 许可证，见 [LICENSE](LICENSE) |
+| 美术图片（AI 辅助生成） | `public/assets/` | 保留所有权利 |
+| 游戏文案、笑话与剧情 | `src/content/` | 保留所有权利 |
+| 第三方依赖 | 见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | 各自的许可证 |
 
-## 声明
+对于「保留所有权利」的内容：允许在游戏中查看与游玩；未经许可，不得提取、再分发，或用于其他作品。
 
-这是一款虚构的单机讽刺小游戏。其中的人物、公司、平台、事件均为虚构，如有雷同纯属巧合，不针对任何真实个人、企业或玩家群体。游戏里的「元」「款」都是虚拟数值，不能兑换真实财物，没有充值，没有抽奖。
+Source code is licensed under the MIT License. Artwork (AI-assisted) and in-game text are All Rights Reserved. See [LICENSE](LICENSE) for the exact scope.
 
-*This is a fictional single-player satire. All people, companies, platforms and events are made up. In-game currency has no real-world value.*
+## 来源说明
 
----
+玩法灵感来自 Orteil 的《Cookie Clicker》以及放置类游戏这一类型。本项目没有使用该游戏的代码、文字或美术。游戏中的美术由 AI 辅助生成。
 
-**小周已下班，水瓶还在加班。**
+## 声明 / Disclaimer
+
+这是一款虚构的单机讽刺小游戏。其中的人物、公司、平台和事件均为虚构，如有雷同纯属巧合，不针对任何真实的个人、企业或玩家群体。游戏中的「元」「款」均为虚拟数值，不能兑换真实财物；游戏不含充值与抽奖，不联网，不收集个人信息。
+
+This is a fictional single-player satire. All people, companies, platforms and events are fictional. In-game currency has no real-world value. The game does not connect to the network and does not collect personal data.
